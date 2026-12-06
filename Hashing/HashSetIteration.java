@@ -19,6 +19,12 @@ public class HashSetIteration {
             System.out.println(it.next());
         }
 
+        // option 2 :- Enhanced for loop ( for - each loop )
+
+        for(Integer num : set){
+            System.out.println(num);
+        }
+
     }
     
 }
